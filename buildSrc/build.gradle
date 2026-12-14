@@ -12,4 +12,12 @@ plugins {
     id 'groovy-gradle-plugin'
 }
 
+repositories {
+    gradlePluginPortal()
+}
+
+dependencies {
+    implementation 'org.jmonkeyengine:jme3-nativeimage-plugin:3.10.0-stable'
+}
+
 
