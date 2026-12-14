@@ -26,6 +26,6 @@ dependencies {
 compileJava.doLast {
     def buildDate = new Date().format('yyyyMMdd')
     println "Writing lemur.build.date:" + buildDate
-    new File(destinationDir, 'lemur.build.date').text = buildDate
+    destinationDirectory.file('lemur.build.date').get().asFile.text = buildDate
 }
 
